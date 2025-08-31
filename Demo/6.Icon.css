@@ -1,0 +1,220 @@
+/* body{
+    background-image: url('../Images/code.jpg');
+    background-size: 100% 100%;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+} */
+/* 
+.screen{
+    height: 700px;
+    box-sizing: border-box;
+    width: 100%;
+    float: left;
+    background-color: red;
+}
+.heading{
+    height: 100%;
+    margin-top: 3%;
+    width: 33.33%;
+    float: left;
+}
+.heading h1{
+    text-align: center;
+    color: white;
+    font-size: 100px;
+    line-height: 1.3;
+}
+
+
+.mobile{
+    height: 100%;
+    width: 50%;
+    background-color: red;
+    background-image: url('../Images/android1.png');
+    background-size: 100% 100%;
+    margin-left: 24%;
+}
+.mobile ul li{
+    display: inline-block;
+    color: white;
+}
+.mobile ul li i{
+    color: white;
+}
+
+.mobile ul li i{
+    color: white;
+    margin-left: 40%;
+}
+
+
+
+.reg{
+    height: 100%;
+    width: 33.33%;
+    margin-top: 3%;
+    margin-left: 5%;
+    box-sizing: border-box;
+    float: left;
+    background-color: aqua;
+} */
+
+
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.background{
+	height: 800px;
+	width: 100%;
+	/* background-color: red; */
+	background-image: url('../Images/code.jpg');
+	background-size: 100% 100%;
+}
+
+.first{
+	height: 90%;
+    margin-top: 4%;
+	width: 30%;
+    cursor: pointer;
+	background-color:hsla(120, 100%, 50%, 0.1);
+	float: left;
+}
+
+.second{
+	height: 85%;
+	width: 31%;
+    cursor: pointer;
+    margin-top: 2%;
+	/* background-color: yellow; */
+	float: left;
+}
+
+.third{
+	height: 80%;
+	width: 29%;
+    margin-top: 2%;
+    cursor: pointer;
+	/* background-color: blue; */
+	float: left;
+}
+.first h1{
+	font-size: 100px;
+	text-align: center;
+	color: white;
+    text-shadow: 7px 0px blue;
+}
+.mobile{
+	height: 90%;
+	width: 65%;
+	background-image: linear-gradient(blue, green, aqua);
+	/* background-image: url('../Images/f4.jpg'); */
+	background-size: 100% 100%;
+	margin-top: 30px;
+	margin-left: 70px;
+	border: double black 8px;
+	border-radius: 30px;
+	box-shadow: 0px 0px 4px 4px white;
+}
+
+.registration_form{
+	height: 90%;
+	width: 80%;
+	background-color:rgba(61, 56, 56, 0.3);
+	margin-top: 40px;
+	margin-left: 70px;
+	border-left: solid 4px red;
+	border-right: solid 4px red;
+	border-radius: 20px;
+    box-shadow: 0px 0px 4px 4px white;
+}
+input{
+    box-shadow: 0px 0px 9px 4px white;
+    background-color: black;
+    color: white;
+}
+.registration_form h1{
+	color: white;
+	padding-top: 60px;
+	font-size: 40px;
+	text-align: center;
+}
+
+.registration_form input{
+	text-align: center;
+	width: 350px;
+	height: 40px;
+	border-radius: 20px;
+	margin-left: 20px;
+	margin-top: 20px;
+	border-left: solid red;
+	border-right: solid red;
+
+}
+
+.battery{
+	list-style-type: none;
+	text-align: center;
+	margin-left: 230px;
+	margin-top: 2px;
+}
+.battery li{
+	display: inline-block;
+	
+}
+
+.mobile h1{
+	color: black;
+	text-align: center;
+	font-size: 50px;
+    margin-top: 55px;
+}
+
+.mobile input{
+	height: 30px;
+	width: 250px;
+	/* text-align: center; */
+	margin-left: 45px;
+    margin-top: 22px;
+	border-radius: 10px;
+    background-color: white;
+}
+
+.apps{
+	list-style-type: none;
+	margin-top: 80px;
+
+}
+.apps li{
+	height: 35px;
+	width: 50px;
+	text-align: center;
+	display: inline-block;
+	font-size: 20px;
+	color: white;
+	margin-top: 10px;
+	padding-top: 15px;
+	margin-left: 27px;
+	border-radius: 10px;
+	background-image: linear-gradient(to right bottom, red,yellow);
+} 
+
+.arrow{
+	list-style-type: none;
+    margin-top: 40px;
+}
+.arrow li{
+	height: 30px;
+	width: 80px;
+	/* text-align: center; */
+	display: inline-block;
+	font-size: 30px;
+	color: black;
+	margin-top: 20px;
+	/* padding-top: 35px; */
+	margin-left: 79px;
+	border-radius: 10px;
+}

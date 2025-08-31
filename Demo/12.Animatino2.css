@@ -1,0 +1,156 @@
+.a{
+    height: 720px;
+    width: 100%;
+    float: left;
+    /* background-color: red; */
+}
+*{
+    margin: 0%;
+    padding: 0px;
+}
+.b{
+    height: 100%;
+    width: 100%;
+    float: left;
+    background-color: green;
+}
+.c{
+    height: 100%;
+    width: 100%;
+    /* margin-left: 2.5%;
+    margin-top: 1.5%; */
+    border-radius: 50%;
+    float: left;
+    background-color: red;
+    position: relative;
+
+    animation-name: demo1;
+    animation-duration: 3s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    /* animation-delay: 1s;
+    animation-timing-function: ease-in;
+    animation-timing-function: ease-out;
+    animation-timing-function: ease-in-out;
+    */
+}
+/* @keyframes demo1{
+    0%{ transform: scale(1,1); }
+    10%{ transform: scale(1.2,1.2); }
+    30%{ transform: scale(1.4,1.4); }
+    70%{ transform: scale(1.6,1.6); }
+    100%{ transform: scale(1.8,1.8); }
+} */
+
+.d{
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 50%;
+    background-color: black;
+    float: left;
+    position: absolute;
+    /* top: 50px;
+    left: 5%; */
+    animation-name: demo2;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    animation-timing-function: ease;
+    /* animation-timing-function: ease-in;
+    animation-timing-function: ease-out;
+    animation-timing-function: ease-in-out; */
+    animation-iteration-count: infinite;
+}
+/* @keyframes demo2{
+    0%{ transform: scale(1,1); }
+    10%{ transform: scale(1.2,1.2); }
+    30%{ transform: scale(1.4,1.4); }
+    70%{ transform: scale(1.6,1.6); }
+    100%{ transform: scale(1.8,1.8); }
+} */
+
+.e{
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 50%;
+    background-color: yellow;
+    float: left;
+}
+.f{
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 50%;
+    background-color: grey;
+    float: left;
+}
+.g{
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 50%;
+    background-color: brown;
+    float: left;
+}
+.i{
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 50%;
+    background-color: purple;
+    float: left;
+    animation: demo7 3s ease infinite;
+}
+/* @keyframes demo7{
+    0%{ transform: scale(1,1); }
+    10%{ transform: scale(1.2,1.2); }
+    30%{ transform: scale(1.4,1.4); }
+    70%{ transform: scale(1.6,1.6); }
+    100%{ transform: scale(1.8,1.8); }
+} */
+.k{
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 50%;
+    background-color: tomato;
+    float: left;
+}
+.l{
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 50%;
+    background-color: aqua;
+    float: left;
+}
+.h{
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 50%;
+    background-color: yellow;
+    float: left;
+    position: relative;
+    
+    animation-name: demo10;
+    animation-duration: 3s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+}
+@keyframes demo10{
+    0%{ transform: scale(1,1); }
+    10%{ transform: scale(1.2,1.2); }
+    30%{ transform: scale(1.4,1.4); }
+    70%{ transform: scale(1.6,1.6); }
+    100%{ transform: scale(1.8,1.8); }
+}

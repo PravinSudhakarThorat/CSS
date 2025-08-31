@@ -1,0 +1,21 @@
+.a{
+    height: 700px;
+    width: 100%;
+    background-image: url('../Images/road.jpg');
+    background-size: 100% 100%;
+}
+img{
+    height: 400px;
+    width: 300px;
+    margin-top: 220px;
+    position: relative;
+    animation-name: cycle;
+    animation-duration: 1.5s;
+    animation-iteration-count: 5;
+    animation-direction: normal;
+    animation-timing-function: ease-in-out;
+}
+@keyframes cycle{
+    0%{top: 0px; left: 0px;}
+    100%{top: 0px; left: 1180px;}
+}

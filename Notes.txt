@@ -1,0 +1,132 @@
+CSS- stand for Cascading style sheet 
+Use for design
+use design on html structure
+
+What is Cascading?
+-User agend combile property values originating from different sources.
+-set of rules that determine style will be applied to an element.
+
+Syntax of css- Use properties
+property-name:valueName;
+
+Types of CSS
+-Inline css(use Style Attribute)
+-Internal css(write in head part use in style tag and use in html file)
+-External css(create a seperate file <link rel="stylesheet" href="FileName.css">)
+
+
+Explain The Various positioning property?
+->The CSS position property is used to define the position of the element on the web page. 
+By using the top, left, bottom, right, and z-index, we can identify the exact position of the element.
+There are 5 position properties in CSS:
+Static (default) - this is the default value, all elements are in order as they appear in the document.
+Relative - the element is positioned relative to its normal position.
+Absolute - the element is positioned absolutely to its positioned depends on parent agar parent par koi position nahi
+          h to body ke hisab se Absolute position work krenga.
+Fixed - the element is positioned related to the browser window.
+Sticky - the element is positioned based on the user’s scroll position.
+
+
+Name the different types of media types?
+->Mobile, Tab, Desktop
+Syntax:
+@media only screen and (min-width: 480px) {
+    body {
+      background-color: lightgreen;
+    }
+  }
+
+
+Explain Different type of selector?
+->id- is unique and represent is #
+class- is use multiple time and represent is (.)
+element- use ele like h2, p, div
+Universal selector- *
+Grouping selector- h1,p,a{}
+
+
+Tell me the diff bet inline block, block and inline?
+->Compared to display: inline, the major difference is that display: inline-block allows to set a width and height on the element.
+Also, with display: inline-block, the top and bottom margins/paddings are respected, but with display: inline they are not.
+Compared to display: block, the major difference is that display: inline-block does not add a line-break after the element, so the element can sit next to other elements.
+
+
+What is z-index and why its used?
+->z-index is the CSS property that controls the stacking order of overlapping elements on a page. 
+An element with a higher z-index value will appear in front of an element with a lower z-index value.
+z-index property specifies the stack order of an element
+
+
+What is responsive design and how do you create it?
+->s a design approach that addresses the range of devices and device sizes, 
+enabling automatic adaption to the screen, whether the content is viewed on a tablet, 
+phone, television, or watch. Responsive web design isn't a separate technology
+
+What is Animation syntax?
+->@keyframes mymove {
+    from {top: 0px;}
+    to {top: 200px;}
+  }
+
+What is box sizing?
+-Box sizing have two properties: content-box and border-box.
+-content-box: it's normal only hight and width leta h.
+-border-box:  it's include height, width and padding 
+means jitni height and width diya h usme hi padding adjust ho jati h.
+
+
+Flexible box :
+  flex box properties
+  parent properties
+    display: flex;
+    justify-content: center;
+    flex-directiron: column;
+    flex-wrap: wrap;
+    align-item:center;
+    align-content:center;
+    flex-grow: grow;
+
+    Child Properties
+        order:2;
+        flex-grow:3;
+        flex-basis:300px;
+        align-self:end;
+        flex-shrink
+*/
+
+Grid box :
+  /* Grid Properties  */
+    /* grid Parent 
+        display : grid;
+        grid-template-row: 1fr 1fr 1fr;
+        grid-template-column: 1fr 1fr 1fr;
+        column-gap: 12px;
+        row-gap: 12px;
+        place-item:center;
+        justify-item;
+        align-item;
+        grid-template-areas: 
+            "main main"
+            "left right";
+        
+        Child classes of grid
+          grid-row-start: 1;
+          grid-row-end: 4;
+          grid-column-start: 1;
+          grid-column-end: 4;
+          or 
+          grid column : span 3; */
+          grid-area
+          /* justify-self: center; */
+          /* align-self: center; */
+          /* place-self: center; */
+
+
+What is vh and vw and if 1000px=vh?
+->If vieport is 1000px to vh is 100vh and 50vw is 500px.
+means 1vh is 1000px/100=10px and 1vw is 100
+
+-If 1rem is 16px to 10rem is 160px
+
+
+What is psuedo classes?

@@ -1,0 +1,112 @@
+.a{
+    height: 150px;
+    width: 150px;
+    border: 10px solid white;
+    box-sizing: border-box;
+    background-image: linear-gradient(to right bottom,red, blue);
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
+.b{
+    height: 150px;
+    width: 150px;
+    box-sizing: border-box;
+    background-image: linear-gradient(to right bottom, blue, red);
+    position: absolute;
+    top: 150px;
+    left: 200px;
+    border: 10px solid white;
+}
+.c{
+    height: 150px;
+    width: 150px;
+    border: 10px solid white;
+    box-sizing: border-box;
+    background-image: linear-gradient(to right bottom,red, blue);
+    position: absolute;
+    top: 250px;
+    left: 300px;
+}
+.d{
+    height: 150px;
+    width: 150px;
+    box-sizing: border-box;
+    background-image: linear-gradient(to right bottom, blue, red);
+    position: absolute;
+    top: 350px;
+    left: 400px;
+    border: 10px solid white;
+}
+.e{
+    height: 150px;
+    width: 150px;
+    border: 10px solid white;
+    background-image: linear-gradient(to right bottom, red, blue);
+    position: absolute;
+    top: 450px;
+    left: 500px;
+    box-sizing: border-box;
+}
+.f{
+    height: 150px;
+    width: 150px;
+    box-sizing: border-box;
+    background-image: linear-gradient(to right bottom, blue, red);
+    position: absolute;
+    top: 550px;
+    left: 600px;
+    border: 10px solid white;
+}
+.g{
+    height: 150px;
+    width: 150px;
+    border: 10px solid white;
+    background-image: linear-gradient(to right bottom, red, blue);
+    position: absolute;
+    top: 650px;
+    left: 700px;
+    box-sizing: border-box;
+}
+.h{
+    height: 150px;
+    width: 150px;
+    box-sizing: border-box;
+    background-image: linear-gradient(to right bottom, blue, red);
+    position: absolute;
+    top: 550px;
+    left: 800px;
+    border: 10px solid white;
+}
+.i{
+    height: 250px;
+    width: 250px;
+    box-sizing: border-box;
+    background-image: linear-gradient(to right bottom, red, blue);
+    border: 10px solid white;
+    position: absolute;
+    top: 350px;
+    left: 900px;
+    z-index: 1;
+}
+.j{
+    height: 400px;
+    width: 400px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    border: 10px solid white;
+    background-image: linear-gradient(to right bottom, blue, red);
+    position: absolute;
+    top: 150px;
+    left: 1000px;
+}
+.k{
+    height: 50px;
+    width: 450px;
+    border: 10px solid white;
+    background-image: linear-gradient(to right, red, blue);
+    position: absolute;
+    top: 250px;
+    left: 1200px;
+    box-sizing: border-box;
+}

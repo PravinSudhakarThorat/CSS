@@ -1,0 +1,78 @@
+* {
+    padding: 0;
+    margin: 0;
+    /* box-sizing: border-box; */
+}
+
+.container {
+    display: grid;
+    grid-template-rows: 80px auto 1fr 80px; /* Use 1fr to make boxmain take remaining space */
+    grid-template-columns: 1fr 4fr 1fr; /* Define the column layout */
+    height: 100vh;
+    text-align: center;
+    grid-template-areas: 
+    "header     header      header"
+    "boxleft    boxbanner   boxright"
+    "boxleft    boxmain     boxright"
+    "boxleft    boxlow      boxright"
+    "footer     footer      footer";
+    gap: 10px;
+}
+
+.header, .footer {
+    padding: 20px;
+    text-align: center;
+    background-color: yellow;
+    grid-column: span 3; /* Span across all three columns */
+}
+
+.boxleft {
+    background-color: aqua;
+    height: 100%; /* Take up the full height of the container */
+    grid-area: boxleft; /* Align with the left side */
+}
+
+.boxright {
+    background-color: aqua;
+    height: 100%; /* Take up the full height of the container */
+    grid-area: boxright; /* Align with the right side */
+}
+
+.boxbanner {
+    background-color: violet;
+    height: 100px; /* Fixed height for the banner */
+    width: 100%; /* Take up the full width of the center column */
+    grid-area: boxbanner; /* Centered at the top */
+}
+
+.boxmain {
+    background-color: orange;
+    grid-area: boxmain; /* Below the banner */
+    width: 100%;
+    height: auto; /* Let it automatically fill the available space */
+}
+
+.boxlow {
+    background-color: violet;
+    height:80px; /* Fixed height for the low area */
+    width: 100%; /* Take up the full width of the center column */
+    grid-area: boxlow; /* Below the main content */
+}
+
+@media only screen and (max-width: 600px) {
+    .container{
+        grid-template-rows: 50px 50px 50px 1fr 50px 50px 50px;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "header"
+            "boxbanner"
+            "boxleft"
+            "boxmain"
+            "boxright"
+            "boxlow"
+            "footer";
+    }
+    .boxbanner{
+        height: 50px;    
+    }
+}

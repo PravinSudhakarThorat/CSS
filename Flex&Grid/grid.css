@@ -1,0 +1,70 @@
+/* *{
+    padding: 0;
+    margin: 0;
+} */
+
+/* Grid Properties  */
+    /* grid Parent 
+        display : grid;
+        grid-template-row: 1fr 1fr 1fr;
+        grid-template-column: 1fr 1fr 1fr;
+        column-gap: 12px;
+        row-gap: 12px;
+        justify-item
+        align-item
+    Child classes of grid
+        grid-row-start: 1;
+        grid-row-end: 4;
+        or 
+        grid column : span 3; */
+        /* justify-self: center; */
+        /* align-self: center; */
+        /* place-self: center; */
+
+.container{
+    background-color: rebeccapurple;
+    height: 700px;
+    width: 900px;
+    display: grid;
+    /* 3*3 grid row and column we can create four by four grid and multi grid also  */
+    /* grid-template-rows: 133px 133px 133px;
+    grid-template-columns: 133px 133px 133px; */
+    /* or  */
+    /* grid-template-rows: repeat(3, ifr);
+    grid-template-columns: repeat(3, 1fr); */
+    /* or  fr means fraction */
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 50px 1fr 1fr;
+    
+    /* gap: 12px; */
+    /* or  */
+    row-gap: 12px;
+    column-gap: 12px;
+
+    /* justify-items: start; */
+
+    /* align-items: center; */
+    place-items: center;
+}
+.item{
+    background: aqua;
+    /* height: 122px;
+    width: 122px; */
+}
+.item1{
+    /* grid-column-start: 1;
+    grid-column-end: 4; */
+    /* grid-row-start: 1;
+    grid-row-end: 4; */
+    /* or  */
+    /* grid-column: 1 / span 3; */
+    /* or  */
+    grid-column: span 3;
+
+
+}
+.item2{
+    /* justify-self: center; */
+    /* align-self: center; */
+    /* place-self: center; */
+}

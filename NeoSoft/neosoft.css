@@ -1,0 +1,69 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.product{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    color: white;
+}
+.product_header, .product_footer{
+    height: 100px;
+    width: 100%;
+    background-color: violet;
+    padding: 10px;
+    text-align: center;
+}
+.product_section{
+    display: grid;
+    height: 500px;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+}
+.product_main{
+    background-color: pink;
+    text-align: center;
+    padding: 20px;
+    width: 700px;
+}
+.product_left{
+    background-color: orange;
+    text-align: center;
+    padding: 20px;
+}
+.product_right{
+    background-color: palevioletred;
+    text-align: center;
+    padding: 20px;
+}
+
+@media only screen and (max-width: 768px) {
+    .product_section {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* Two columns layout for left and right */
+        grid-template-areas: 
+            "main main"
+            "left right";
+        height: auto; /* Adjust height to fit content */
+    }
+    
+    .product_main {
+        grid-area: main;
+        height: 300px;
+        width: 100%; /* Main column takes up full width */
+    }
+    
+    .product_left {
+        grid-area: left;
+        height: 100px;
+        width: 100%; /* Each column takes full width of its grid cell */
+    }
+    
+    .product_right {
+        grid-area: right;
+        height: 100px;
+        width: 100%; /* Each column takes full width of its grid cell */
+    }
+}
+

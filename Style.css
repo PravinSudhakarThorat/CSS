@@ -1,0 +1,678 @@
+/* Border  */
+.border_properties{
+    height: 300px;
+    width: 300px;
+    background-color: yellow;
+    /* border-width: 2px; */
+    border-style: solid;
+    border-color: red;
+    border: 2px solid red;
+    outline: 2px solid blue;
+    /* Inline border and outline border madhe space yeil */
+    outline-offset: 10px;
+}
+
+/* border-radius */
+.border-rad{
+    height: 500px;
+    width: 500px;
+    background-color: yellow;
+    margin: 100px;
+    /* border-radius: 50px; */
+    /* border-radius: 50px 100px; */
+    /* border-radius: 50px 100px 150px; */
+    /* border-radius: 50px 100px 150px 0px; */
+    border-radius: 50%;
+}
+
+/* Text Properties */
+.text_properties{
+    color: red;
+    /* all text capital hoel */
+    text-transform: uppercase;
+    /* all text lower hoel */
+    text-transform: lowercase;
+    /* all text cha first word cha pahila letter capital hote  */
+    text-transform: capitalize;
+    /* all text la underline yeil */
+    text-decoration: underline;
+    /* all text la line vrti yeil */
+    text-decoration: overline;
+    /* text madhun line pass hoel */
+    text-decoration: line-through;
+    text-decoration-color: blue;
+    text-decoration-style: dotted;
+
+    /* all text left right center move hoel */
+    text-align: left;
+    text-align: right;
+    text-align: center;
+    /* all text cha left right space remove krel */
+    text-align: justify;
+
+    /* fkt text chya last line vr use hoel */
+    text-align-last: left;
+    text-align-last: right;
+    text-align-last: center;
+
+    /* paragraf tab jasa use krto tya sarka first line la use hoto  */
+    text-indent: 150px;
+
+    /* letter la space denyasathi */
+    letter-spacing: 5px;
+    /* pratyek word la space denyasathi */
+    word-spacing: 30px;
+    /* line to line hight denuasathi */
+    line-height: 2.0;
+}
+
+
+/* Font_Properties */
+.font{
+    font-size: 30px;
+    font-weight: bold;
+    font-weight: normal;
+    font-style: italic;
+    /* font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+    font-family: 'Baloo 2', cursive;;
+}
+
+
+/* Float and Clear properties  */
+.float-properties{
+    height: 300px;
+    float: left;
+    /* float: right; */
+}
+.clear-properties{
+    height: 300px;
+    /* left side la kahi space asel tr to remove krto */
+    clear: left;
+    float: left;
+}
+
+.background-properties{
+    height: 800px;
+    width: 100%;
+    background-color: tomato;
+    background-image: url("Images/ft1.png");
+    /* size is first width and then height */
+    /* background-size: 100% 100%; */
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-repeat: no-repeat;
+
+    background-position: top left;
+    background-position: top right;
+    background-position: top center;
+    background-position: center left;
+    background-position: center center;
+    background-position: center right;
+    background-position: bottom left;
+    background-position: bottom right;
+    background-position: bottom center;
+
+    background-position: 200px 350px;
+}
+.bg{
+    height: 700px;
+    width: 100%;
+    background-image: url("https://cdn.pixabay.com/photo/2015/12/01/20/28/road-1072821_960_720.jpg");
+    background-size: 100% 100%;
+    background-attachment: scroll;
+    background-attachment: fixed;
+}
+
+
+/* Color Format  */
+.color{
+    height: 200px;
+    width: 50%;
+    background-color: brown;
+}
+.hex_color{
+    height: 200px;
+    width: 50%;
+    background-color: #f57777;
+}
+.rgb_color{
+    height: 200px;
+    width: 50%;
+    background-color: rgb(185, 82, 82);
+}
+/* RGBA format red green blue alpha format  */
+.rgba_format{
+    height: 200px;
+    width: 50%;
+    background-color: rgba(237, 52, 52,0.5);
+}
+/* hsl format- heu situration% lightness% format  */
+.hsl_format{
+    height: 200px;
+    width: 50%;
+    background-color: hsl(30, 85%, 55%);
+}
+
+.hsla_color{
+    height: 500px;
+    width: 100%;
+    background-image: url('Images/brick.jpg');
+    background-size: 100% 100%;
+}
+.transparant{
+    height: 100%;
+    width: 100%;
+    background-color: hsla(2, 89%, 51%, 0.25);
+}
+
+/* Height and width  */
+.hw img{
+    /* height: 200px; */
+    /* width: 100px; */
+    min-height: 100px;
+    min-width: 100px;
+    max-height: 400px;
+    max-width: 300px;
+}
+
+/* Overflow */
+.overflow{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    overflow: hidden;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    overflow-y: scroll;
+}
+
+/* shadow  */
+.text_shadow{
+    text-align: center;
+    color: tomato;
+    font-size: 100px;
+    /* first left to right then top to bottom move hote */
+    text-shadow: 2px 2px black;
+}
+.box_shadow{
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    margin: 100px;
+    box-shadow: 10px 10px 10px 10px red;
+}
+
+/* Linear anf Radial Gradiant */
+.linear_gradiant{
+    height: 400px;
+    width: 400px;
+    float: left;
+    /* background-color: red; */
+    /* square braces madhe show hoto  */
+    /* background-image: linear-gddradient(red, green, blue); */
+    /* right to bottom move hoeld */
+    background-image: linear-gradient(to right bottom,red, green, blue);
+}
+.radial_gradiant{
+    height: 400px;
+    width: 400px;
+    margin-left: 50px;
+    float: left;
+    /* circle madhe show hoto  */
+    background-image: radial-gradient( red, green, blue);
+}
+
+/* Opacity Make blur */
+.opacity{
+    background-color: red;
+    opacity: 0.3;
+}
+
+/* Display And Visibility */
+/* display none is remove space but visibility hidden is not remove space is remove only that data  */
+.display{
+    height: 400px;
+    width: 50%;
+    background-color: yellow;
+    display: block;
+    display: none;
+    display: table-cell;
+    display: table-column;
+    display: inline-block;
+
+    visibility: hidden;
+}
+.visibility{
+    height: 400px;
+    width: 50%;
+    background-color: red;
+    /* visibility: hidden; */
+}
+
+/* Cursor  */
+.cursor{
+    height: 500px;
+    width: 500px;
+    background-color: aqua;
+    cursor: pointer;
+    cursor: progress;
+    cursor: wait;
+    cursor: help;
+    cursor: text;
+    cursor: copy;
+    cursor: grab;
+    cursor: zoom-in;
+    cursor: zoom-out;
+    cursor: not-allowed;
+    cursor: crosshair;
+    cursor: se-resize;
+    cursor: s-resize;
+}
+
+/* Icons */
+.icons li{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    /* background-color: black; */
+    border: 2px solid yellow;
+    display: inline-block;
+    text-align: center;
+    margin-left: 20px;
+}
+.icons li i{
+    margin-top: 50px;
+    color: red;
+    font-size: 40px;
+}
+
+/* Positions */
+
+/* position relative to tyachi jaga sodat nahi jiddi ahe to to tyachya jagyavrch kam krto  */
+.rel{
+    height: 300px;
+    width: 300px;
+    background-color: red;
+    bottom: 00px;
+    top: 20px;
+    float: left;
+}
+
+/* position absolute aapn jithe mhanu tithe firto screen vr and to overlap pn hoto
+mhnaje absolute position aaply marji nusar chalto. */
+.abs{
+    height: 300px;
+    width: 300px;
+    background-color: yellow;
+    float: left;
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    /* top: 50px;
+    left: 50px; */
+}
+
+/* position sticky tyachi jaga fixed krto mhanje kitihi scroll kel tri to jagyavrch rahto 
+jas ki ekhad lai jiddi ast kiti marl tri hi position menu bar vr jast use hote */
+.strpos{
+    height: 1500px;
+    width: 100%;
+    background-color: aqua;
+    float: left;
+}
+.one{
+    height: 100px;
+    width: 100%;
+    background-color: green;
+    float: left;
+}
+.two{
+    height: 100px;
+    width: 100%;
+    background-color: red;
+    float: left;
+    position: sticky;
+    top: 0px;
+}
+.three{
+    height: 200px;
+    width: 100%;
+    float: left;
+    background-color: blue;
+}
+
+/* position fixed ha tyachya jagyavrun halat nahi kiti pn scroll kel tri jaga sodatch nahi */
+.posfix{
+    height: 1000px;
+    width: 100%;
+    float: left;
+    background-color: palevioletred;
+}
+.posfixed{
+    height: 100px;
+    width: 100px;
+    float: left;
+    background-color: black;
+    border-radius: 50%;
+    position: fixed;
+}
+
+/* Z Index tyachi priority vadhavnyasathi use hoto  */
+/* mhanje konta div nahitr kahi asu te vrti ghenyasathi use hoto  */
+.z{
+    height: 150px;
+    width: 150px;
+    background-color: red;
+    float: left;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    border: 10px solid white;
+    z-index: 1;
+}
+.x{
+    height: 150px;
+    width: 150px;
+    background-color: green;
+    float: left;
+    position: absolute;
+    top: 75px;
+    left: 75px;
+    border: 10px solid white;
+    z-index: 2;
+}
+.y{
+    height: 150px;
+    width: 150px;
+    background-color: blue;
+    float: left;
+    border: 10px solid white;
+    position: absolute;
+    top: 150px;
+    left: 150px;
+    z-index: 3;
+}
+
+/* .transition */
+.transition_box{
+    height: 100px;
+    width: 100px;
+    /* float: left; */
+    background-color: red;
+    transition-property: width; 
+    transition-duration: 4s;
+    transition-delay: 2s;
+    /* By default  */
+    transition-timing-function: ease;
+    /* starting la slow hot jato  */
+    transition-timing-function: ease-in;
+    /* last la slow hoto  */
+    transition-timing-function: ease-out;
+    /* starting and last la slow chalto */
+    transition-timing-function: ease-in-out; 
+    /* transition: all 3px 4px ease; */
+}
+.transition_box:hover{
+    width: 100%;
+}
+.transition1{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    transition-property: height;
+    transition-duration: 5s;
+    transition-delay: 2s;
+    transition-timing-function: ease-in-out;
+}
+.transition1:hover{
+    height: 600px;
+}
+
+/* Transform  */
+.tranrotate{
+    height: 200px;
+    width: 200px;
+    margin: 100px;
+    background-image: linear-gradient(red, yellow);
+}
+.tranrotate:hover{
+    transform: rotate(190deg);
+    /* rotate also use x and y direction  */
+}
+
+.scale1{
+    height: 250px;
+    width: 250px;
+    margin: 100px;
+    background-image: linear-gradient(blue, green);
+}
+.scale1:hover{
+    /* use for zoom  */
+    transform: scale(1.6, 2.7);
+    transform: scaleX(1,6);
+    /* transition-duration: 5s; */
+    transform: scaleY(2,7);
+}
+
+/* transform: translate - use this is same of margin */
+
+.skew1{
+    height: 300px;
+    width: 300px;
+    margin: 300px;
+    background-image: linear-gradient(aqua, green);
+}
+.skew1:hover{
+    /* skew flip krto means tirka krto like img etc */
+    transform: skew(10deg, 40deg);
+}
+
+/* Animation */
+.animate{
+    height: 400px;
+    width: 400px;
+    background-color: red;
+    animation-name: demo;
+    animation-duration: 20s;
+    animation-delay: 3s;
+    animation-timing-function: ease;
+    animation-timing-function: ease-in;
+    animation-timing-function: ease-out;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 10;
+}
+@keyframes demo{
+    /* from{background-color: yellow;}
+    to{background-color: aqua;} */
+
+    /* Percentage part  */
+    0%{background-color: blue;}
+    10%{background-color: yellow;}
+    20%{background-color: green;}
+    30%{background-color: aqua;}
+    40%{background-color: purple;}
+    50%{background-color: chocolate;}
+    60%{background-color: tomato;}
+    70%{background-color: grey;}
+    80%{background-color: pink;}
+    90%{background-color: brown;}
+    100%{background-color: violet;}
+}
+
+/* Demo of Animation  */
+.demo{
+    height: 700px;
+    width: 100%;
+    float: left;
+    background-color: aqua;
+}
+.ball_demo{
+    height: 50px;
+    width: 50px;
+    float: left;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+
+    animation-name: demo;
+    animation-duration: 10s;
+    animation-iteration-count: 4;
+    animation-direction: reverse;
+    animation-direction: alternate-reverse;
+    animation-direction: alternate;
+}
+@keyframes demo{
+    0%{top: 0px; left: 0px;}
+    10%{top: 650px; left: 0px;}
+    15%{top: 650px; left: 15%;}
+    25%{top: 0px; left: 15%;}
+    30%{top: 0px; left: 30%;}
+    40%{top: 650px; left: 30%;}
+    45%{top: 650px; left: 45%;}
+    50%{top: 0px; left: 45%;}
+    55%{top: 0px; left: 60%;}
+    60%{top: 650px; left: 60%;}
+    70%{top: 650px; left: 75%;}
+    75%{top: 0px; left: 75%;}
+    80%{top: 0px; left: 90%;}
+    90%{top: 650px; left: 90%;}
+    100%{top: 650px; left: 97%;}
+}
+
+/* Media Query - Use Responsive page  */
+.bg{
+    height: 500px;
+    width: 100%;
+    float: left;
+    background-color: #f57777;
+}
+@media (max-width:659px){
+    /* Mobile 0-659 */
+    .bg{
+        background-color: purple;
+    }
+}
+@media (min-width:660px){
+    /* tab 660-959 */
+    .bg{
+        background-color: green;
+    }
+}
+@media (min-width: 960px){
+    /* Laptop 960-1199*/
+    .bg{
+        background-color: red;
+    }
+}
+@media (min-width:1200px){
+    /* Computer 1200------ */
+    .bg{
+        background-color: blue;
+    }
+}
+
+/* Demo of Media Query */
+.media_box{
+    height: 300px;
+    width: 12.5%;
+    background-color: pink;
+    border: 2px solid red;
+    box-sizing: border-box;
+    float: left;
+}
+
+@media (max-width:659px){
+    .media_box{
+        width: 50%;
+    }
+}
+@media (min-width:660px){
+    .media_box{
+        width: 25%;
+    }
+}
+@media (min-width:960px){
+    .media_box{
+        width: 16.66%;
+    }
+}
+@media (min-width:1200px){
+    .media_box{
+        width: 12.5%;
+    }
+}
+
+
+/* Flexbox  */
+.flex-container{
+    display: flex;
+    height: 500px;
+    border: 2px solid black;
+    /* default row  */
+    flex-direction: row;
+    /* flex-direction: column;
+    flex-direction: column-reverse;
+    flex-direction: row-reverse; */
+    justify-content: center;
+    justify-content: flex-end;
+    justify-content: flex-start;
+    /* justify-content: space-between;
+    justify-content: space-around;
+    justify-content: space-evenly; */
+    /* justify-content: end; */
+    text-align: center;
+    align-items: center;
+    align-items: flex-end;
+    align-items: flex-start;
+    flex-wrap: wrap-reverse;
+    flex-wrap: wrap;
+    /* flex-direction and flex wrap shortcut */
+    /* flex-flow: column wrap; */
+}
+.flex-item{
+    height: 130px;
+    width: 150px;
+    background-color: red;
+    margin: 10px;
+    border: 2px solid black;
+}
+.item1{
+    order: 2;
+    /* flex-grow: 5; */
+    /* flex-shrink: 2; */
+    align-self: center;
+}
+.item3{
+    order: 4;
+    /* flex-grow: 3; */
+}
+
+/* Grid  */
+
+.container{
+    /* height: 700px; */
+    /* width: 900px; */
+    background-color: red;
+    display: grid;
+    grid-template-rows: 140px 140px 140px;
+    grid-template-columns: 140px 140px 140px;
+    /* grid-template-columns: repeat(3, 1fr); */
+    /* grid-template-rows: repeat(3. 1fr); */
+    /* or */
+    /* grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr; */
+    row-gap: 12px;
+    column-gap: 12px;
+    place-items: center;
+}
+.item1{
+    /* height: 120px;
+    width: 120px; */
+    background-color: purple;
+}
+.item2{
+    /* grid-column-start: 1;
+    grid-column-end: 3; */
+    /* or */
+    grid-column: 1 / span3;
+}

@@ -1,0 +1,287 @@
+.hmemu1{
+	height: 80px;
+	width: 100%;
+	float: left;
+	border-top: solid 1px;
+}
+
+.menu{
+	height: 100%;
+	width: 20%;
+	float: left;
+}
+.instruction{
+	height: 100%;
+	width: 50%;
+	float: left;
+}
+.instruction ul{
+	list-style-type: none;
+	margin-left: 200px;
+}
+.instruction ul li{
+	display: inline-block;
+	margin-left: 80px;
+	margin-top: 20px;
+	font-size: 20px;
+}
+
+.line{
+	height: 4px;
+	width: 200px;
+	float: left;
+	background-color:red;
+	position: absolute;
+	top: 85px;
+	right: 550px;
+}
+.hmenulogo{
+	height: 100%;
+	width: 25%;
+	float: left;
+}
+
+.hmemu2{
+	height: 80px;
+	width: 100%;
+	float: left;
+	border-top: solid 1px;
+	border-bottom: solid 1px;
+}
+.hmemu3{
+	height: 700px;
+	width: 100%;
+	float: left;
+}
+.vmenu1{
+	height: 100%;
+	width: 35%;
+	float: left;
+	overflow: scroll;
+}
+
+.vmenu2{
+	height: 100%;
+	width: 65%;
+	float: left;
+	overflow: scroll;
+}
+.row1{
+	height: 80px;
+	width: 70%;
+	float: left;
+	border: 1px solid;
+	box-sizing: border-box;
+	padding-top: 40px;
+}
+
+.row2{
+	height: 80px;
+	width: 30%;
+	float: left;
+	color: green;
+	border: 1px solid black;
+	box-sizing: border-box;
+	text-align: center;
+	padding-top: 40px;
+}
+
+.vmenu2row1{
+	height: 120px;
+	width: 100%;
+	float: left;
+}
+.vmenu2row2{
+	height: 80px;
+	width: 100%;
+	float: left;
+}
+.vmenu2row3{
+	height: 600px;
+	width: 100%;
+	float: left;
+}
+.stud{
+	height: 120px;
+	width: 22%;
+	background-color: #f2f2f2;
+	float: left;
+	margin: 10px;
+}
+.logo{
+	height: 40px;
+	width: 40px;
+	float: left;
+	position: sticky;
+	margin-top: 10px;
+	margin-left: 10px;
+
+}
+.logo img{
+	border-radius: 50%;
+	float: left;
+	position:absolute;
+}
+.name{
+	margin-left: 80px;
+	padding-top: -50px;
+}
+.a{
+	height: 60%;
+	width: 30%;
+	float: left;
+}
+.b{
+	height: 60%;
+	width: 70%;
+	float: left;
+	font-size: 15px;
+	margin-top: 20px;
+
+}
+
+.a2zlist{
+	list-style-type: none;
+}
+.a2zlist li{
+	display: inline-block;
+	margin: 10px;
+	margin-top: -10px;
+	font-size: 20px;
+}
+
+
+.button{
+	height: 100%;
+	width: 12%;
+	float: left;
+}
+.button input{
+	height: 40px;
+	width: 100px;
+	margin-top: 20px;
+	margin-left: 60px;
+}
+.message{
+	height: 100%;
+	width: 8%;
+	float: left;
+}
+.message ul{
+	list-style-type: none;
+}
+.message li{
+	font-size: 30px;
+	margin-top: 25px;
+	margin-left: -10px;
+}
+
+.optionlist{
+	height: 100%;
+	width: 15%;
+	/* background-color: darkred; */
+	float: left;
+}
+.optionlist select{
+	height: 30px;
+	width: 120px;
+	margin-left: 80px;
+	margin-top: 30px;
+}
+
+.setting{
+	font-size: 30px;
+	margin-left: 930px;
+
+}
+.setting i{
+	margin-top: 20px;
+}
+
+.allstd i{
+	margin-left: 20px;
+	font-size: 30px;
+
+}
+.allstd b{
+	margin-left: 20px;
+	font-size: 15px;
+
+}
+
+
+.check{
+	height: 25px;
+	width: 180px;
+	margin-left: 80px;
+	margin-top: 20px;
+
+}
+
+.Turnedin i{
+	font-size: 30px;
+	margin-left: 20px;
+	margin-top: 50px;
+}
+.Turnedin b{
+	font-size: 15px;
+	margin-left: 20px;
+}
+
+
+.block1{
+	height: 100px;
+	width: 130px;
+	float: left;
+	background-color: white;
+	border-right: solid 1px red;
+	margin-top: 10px;
+}
+.block2{
+	height: 100px;
+	width: 130px;
+	float: left;
+	background-color: white;
+	margin-top: 10px;
+}
+.block1 h1{
+	margin-left: 40px;
+}
+
+.block2 h1{
+	margin-left: 40px;
+}
+.assi{
+	margin-left: 30px;
+	font-size: 20px;
+}
+.assi i{
+	margin-top: 30px;
+	font-size: 20px;
+}
+
+.stdlogo{
+	height: 50px;
+	width: 50px;
+	margin-top: -15px;
+	/* background-color:yellow; */
+	float: left;
+}
+.stdname{
+	height: 100%;
+	width: 50%;
+	margin-top: 5px;
+	margin-left: 10px;
+	/* background-color: red; */
+	float: left;
+}
+.mbox{
+	height: 100%;
+	width: 30px;
+	font-size: 30px;
+	float: left;
+	/* background-color: silver; */
+}
+.stdlogo img{
+	border-radius: 50%;
+}

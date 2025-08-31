@@ -1,0 +1,25 @@
+.plan{
+    height: 700px;
+    width: 100%;
+    background-image: url('../Images/Airoplane.PNG');
+    background-size: 100% 100%;
+}
+
+img{
+    height: 200px;
+    width: 300px;
+    margin-left: 1200px;
+    margin-top: 370px;
+    position: relative;
+
+    animation-name: plane;
+    animation-duration: 8s;
+}
+@keyframes plane{
+    0%{top: 0px; right: 0px;}
+    10%{top: 0px; right: 27%;}
+    /* 55%{top: -300px; right: 50%;} */
+    100%{top: -700px; right: 100%;}
+    /* 15%{top: 650px; left: 15%;}
+    25%{top: 0px; left: 15%;} */
+}

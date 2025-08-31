@@ -1,0 +1,34 @@
+body{
+    height: 00px;
+    width: 100%;
+    background-image: url("../Images/mario2.PNG");
+    /* background-size: 100% 100%; */
+    background-repeat: no-repeat;
+    /* background-color: red; */
+}
+img{
+    height: 200px;
+    width: 150px;
+    margin-top: 300px;
+    position: relative;
+    animation-name: mario;
+    animation-duration: 10s;
+}
+@keyframes mario{
+    0%{top: 0px; left: 0px;}
+    10%{top: 0px; left: 60px;}
+    15%{top: -50px; left: 60px;}
+    20%{top: -50px; left: 180px;}
+    25%{top: -140px; left: 180px;}
+    30%{top: -140px; left: 285px;}
+    40%{top: -200px; left: 285px;}
+    45%{top: -200px; left: 425px;}
+    50%{top: -280px; left: 425px;}
+    55%{top: -280px; left: 550px;}
+    60%{top: -340px; left: 550px;}
+    70%{top: -340px; left: 685px;}
+    75%{top: -420px; left: 685px;}
+    80%{top: -420px; left: 820px;}
+    90%{top: -480px; left: 820px;}
+    100%{top: -480px; left: 900px;}
+}

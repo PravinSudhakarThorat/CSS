@@ -1,0 +1,79 @@
+.a{
+    height: 700px;
+    width: 100%;
+    float: left;
+}
+.b{
+    height: 150px;
+    width: 10%;
+    background-color: yellow;
+    border: 10px groove red;
+    float: left;
+    box-sizing: border-box;
+    border-top-right-radius: 30px;
+}
+.d{
+    height: 150px;
+    width: 10%;
+    background-color: yellow;
+    border: 10px groove red;
+    float: left;
+    box-sizing: border-box;
+    border-top-left-radius: 30px;
+}
+
+.e{
+    height: 150px;
+    width: 10%;
+    border: 10px groove red;
+    border-bottom-right-radius: 30px;
+    box-sizing: border-box;
+    float: left;
+    background-color: yellow;
+}
+.f{
+    height: 150px;
+    width: 10%;
+    background-color: yellow;
+    border: 10px groove red;
+    border-bottom-left-radius: 30px;
+    float: left;
+    box-sizing: border-box;
+}
+
+.g{
+    height: 150px;
+    width: 10%;
+    float: left;
+    background-color: blue;
+    border-bottom-right-radius: 100%;
+    box-sizing: border-box;
+    border: 10px groove red;
+}
+.h{
+    height: 150px;
+    width: 10%;
+    border: 10px groove red;
+    border-bottom-left-radius: 100%;
+    background-color: blue;
+    box-sizing: border-box;
+    float: left;
+}
+.i{
+    height: 150px;
+    width: 10%;
+    border: 10px groove red;
+    border-top-right-radius: 100%;
+    float: left;
+    box-sizing: border-box;
+    background-color: blue;
+}
+.j{
+    height: 150px;
+    width: 10%;
+    float: left;
+    background-color: blue;
+    border: 10px groove red;
+    box-sizing: border-box;
+    border-top-left-radius: 100%;
+}

@@ -1,0 +1,60 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    /* box-sizing: border-box; */
+}
+/* flex properties */
+/* parent properties
+    display: flex;
+    justify-content: center;
+    flex-directiron: column;
+    flex-wrap: wrap;
+    align-item:center;
+    align-content:center;
+    flex-grow: grow;
+
+    Child Properties
+        order:2;
+        flex-grow:3;
+        flex-basis:300px;
+        align-self:end;
+*/
+.container{
+    width: 1170px;
+    margin: auto;
+    border: 1px solid red;
+    height: 500px;
+    display: flex;
+    /* flex-direction: row-reverse; */
+    justify-content: center;
+    flex-wrap: wrap;
+    /* align-items: center; align-items vertically kam krti h  */
+    align-items: center;
+    /* align-content sare item ko top /bottom ko leke jata h. */
+    align-content: start;
+    /* flex-grow: 1; jitni jagah li h utni me same space bat lega means size ke hisab se space bat leta h */
+}
+.item1, .item5{
+    padding: 10px;
+    margin: 10px;
+    flex-grow: 2;
+    border: 1px solid black;
+    /* width: 400px; */
+    background-color: yellow;
+}
+.item5{
+    order: 3;
+    /* flex-grow: 3; */
+    /* flex-basis: ek width ki tarah kam krta h. */
+    flex-basis: 300px;
+    /* align-self: vertically work krta h flex end dete h to o niche ki taraf jayega */
+    align-self: flex-end;
+}
+@media only screen and (max-width:480px) {
+    .container{
+        width: 100%;
+        /* display: flex; */
+        flex-direction: column;
+        /* flex-direction: column-reverse; */
+    }
+}

@@ -1,0 +1,359 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+header{
+    height: 7rem;
+    /* height: 100px; */
+    width: 100%;
+    background-color: darkblue;
+    float: left;
+}
+.debebName{
+    height: 5rem;
+    width: 100%;
+    float: left;
+    position: sticky;
+    top: 0rem;
+    background-color: blue;
+}
+.debebName h2{
+    font-size: 3rem;
+    padding-top: .4rem;
+    float: left;
+    color: white;
+}
+.debebName h2 span{
+    color: yellow;
+}
+.debebName button{
+    float: right;
+    background-color: yellowgreen;
+    font-size: 2.3rem;
+    padding: 0.5rem;
+    margin-top: .4rem;
+    color: white;
+    margin-right: 2rem;
+}
+@media(max-width:660px){
+    .debebName{
+        background-color: darkblue;
+    }
+}
+.denebHeader{
+    height: 100%;
+    width: 30%;
+    float: left;
+    text-align: center;
+    padding-top: .8rem;
+    padding-left: 5rem;
+    box-sizing: border-box;
+}
+.denebHeader h1{
+    font-size: 4rem;
+    color: orange;
+    text-align: start;
+}
+.deneb{
+    height: 100%;
+    width: 70%;
+    text-align: center;
+    float: left;
+}
+.deneb ul li{
+    display: inline-block;
+    font-size: 2rem;
+    padding-top: 1.8rem;
+    padding-left: 2rem;
+    box-sizing: border-box;
+}
+.deneb ul li a{
+    color: white;
+    text-decoration: none;
+}
+@media(max-width:660px){
+    .denebHeader{
+        width: 25%;
+        float: left;
+        padding-left: 0%;
+        background-color: black;
+    }
+    .denebHeader h1{
+        font-size: 4rem;
+        color: white;
+    }
+    .deneb{
+        width: 75%;
+        float: left;
+        background-color: black;
+    }
+    .deneb ul li{
+        padding-left: 0.8rem;
+        padding-top: 3rem;
+        font-size: 1.4rem;
+    }
+}
+
+.container{
+    height: 71rem;
+    width: 100%;
+    background-image: url('../Images/girlwithtablet.jpg');
+    background-size: 100% 100%;
+}
+.container1 h1{
+    font-size: 6rem;
+    font-weight: bold;
+    padding-left: 15rem;
+    padding-top: 25rem;
+}
+.container2{
+    font-size: 1.8rem;
+    color: orange;
+    padding-left: 17rem;
+}
+@media(max-width:660px){
+    .container1 h1{
+        padding: 0%;
+        padding-top: 26rem;
+    }
+    .container2{
+        padding: 0%;
+        padding-left: 2rem;
+    }
+}
+
+.project{
+    height: 72rem;
+    width: 100%;
+    float: left;
+    text-align: center;
+}
+.latest_project h1{
+    font-size: 4rem;
+    margin-top: 7rem;
+}
+.latest_project p{
+    font-size: 2rem;
+    margin-top: 1.5rem;
+}
+.project_heading{
+    padding-top: 4rem;
+    font-size: 2rem;
+}
+.project_heading ul li{
+    text-decoration: none;
+    display: inline-block;
+    border: .1rem solid black;
+    padding: .7rem 2.5rem;
+    margin-left: 1.4rem;
+    border-radius: 2rem;
+}
+.project_color{
+    color: white;
+    background-color: orange;
+}
+.project_img{
+    padding-top: 6rem;
+    float: left;
+    text-align: left;
+}
+.project_img img{
+    padding-right: 3rem;
+}
+.firstimg{
+    margin-left: 15rem;
+}
+.project_img h1{
+    font-size: 2.4rem;
+}
+.project_img h1:hover{
+    color: orange;
+}
+.project_img p{
+    font-size: 2rem;
+}
+@media(max-width:660px){
+    .project{
+        height: 135rem;
+    }
+    .heading_media{
+        margin-top: 2.2rem;
+    }
+    .project_heading{
+        font-size: 1.6rem;
+    }
+    .project_img{
+        margin-left: 5rem;
+        padding-top: 2.5rem;
+    }
+    .firstimg{
+        margin-left: 5rem;
+    }
+}
+
+.What_people_say{
+    height: 72rem;
+    width: 100%;
+    float: left;
+    text-align: center;
+}
+.say_img{
+    margin-top: 6rem;
+}
+.say_img img{
+    border-radius: 50%;
+    height: 23rem;
+    border-right: 2.5rem solid orange;
+    border-top: 1rem solid orange;
+}
+.say_img p{
+    font-size: 8rem;
+    height: 6rem;
+    width: 6rem;
+    color: white;
+    border-radius: 50%;
+    background-color: orange;
+    position: relative;
+    bottom: 23rem;
+    left: 63.2rem;
+}
+.say_name{
+    margin-top: -4rem;
+}
+.say_name h1{
+    font-size: 3.6rem;
+}
+.say_name h3{
+    font-size: 2rem;
+    color: orange;
+}
+.say_lorem{
+    font-size: 1.8rem;
+    margin: 2rem 10rem;
+}
+@media(max-width:660px){
+    .What_people_say{
+        height: 115rem;
+    }
+    .say_img p{
+        position: relative;
+        left: 12rem;
+    }
+}
+
+.getting_touch_with_us{
+    width: 100%;
+    float: left;
+    text-align: center;
+}
+.touch_with{
+    width: 45%;
+    float: left;
+    margin-top: 18rem;
+}
+.touch_with_us h1{
+    font-size: 5rem;
+    margin-top: 3rem;
+}
+.touch_form input{
+    padding: 1.2rem 7.5rem;
+    border-radius: 2rem;
+    margin: 3rem;
+}
+.touch_form1 input{
+    padding: 1.2rem 7.5rem;
+    border-radius: 2rem;
+    margin: 3rem;
+}
+textarea{
+    border-radius: 2rem;
+    padding: 2rem;
+    margin-top: 2.4rem;
+    box-shadow: 0.2rem .4rem 3rem 0rem black;
+}
+.touch_form1 button{
+    padding: 1.4rem 3rem;
+    font-weight: bold;
+    margin: 5.5rem;
+    margin-left: 170px;
+    border-radius: 1.3rem;
+    background-color: orange;
+    color: white;
+    border: none;
+}
+@media(max-width:660px){
+    .touch_with{
+        width: 100%;
+    }
+    .touch_with img{
+        width: 90%;
+    }
+    .touch_with_us{
+        width: 100%;
+    }
+    textarea{
+        width: 85%;
+        margin-left: 1rem;
+    }
+    .touch_form input{
+        margin-top: 2%;
+    }
+    .touch_form1 input{
+        margin-top: 1%;
+    }
+    .touch_form1 button{ 
+        margin-left: 0%;
+    }
+}
+
+.project_mind{
+    width: 70%;
+    float: left;
+    background-color: olivedrab;
+    margin-left: 13%;
+    text-align: center;
+    color: white;
+}
+.project_mind1{
+    width: 65%;
+    float: left;
+}
+.project_mind1 h1{
+    font-size: 4rem;
+    margin-top: 3rem;
+}
+.project_mind1 p{
+    font-size: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+.project_mind2{
+    float: left;
+    width: 35%;
+}
+.project_mind2 button{
+    padding: 1.2rem 3.5rem;
+    background-color: orange;
+    color: white;
+    border-radius: 1.5rem;
+    border: none;
+    font-weight: bold;
+    margin-top: 7rem;
+}
+@media(max-width:660px){
+    .project_mind1{
+        width: 100%;
+    }
+    .project_mind2{
+        width: 100%;
+    }
+    .project_mind2 button{
+        margin-top: 0%;
+        margin-bottom: 3rem;
+    }
+}

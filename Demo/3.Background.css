@@ -1,0 +1,75 @@
+body{
+    background-image: url("../Images/brick.jpg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+.bg{
+    height: 650px;
+    width: 100%;
+    margin-left: 3%;
+    float: left;
+    /* margin-top: 5%; */
+}
+.dev{
+    height: 52%;
+    width: 20%;
+    /* background-color: red; */
+    float: left;
+    margin-left: 5%;
+    margin-top: 5%;
+    border-top: 5px solid white;
+    border-bottom: 5px solid white;
+}
+.dev img{
+    height: 50%;
+    width: 50%;
+    margin-top: 5%;
+    margin-left: 25%;
+    border-radius: 100%;
+    box-sizing: border-box;
+    border-top: 15px solid chocolate;
+    border-bottom: 15px solid chocolate;
+}
+.dev h2{
+    text-align: center;
+    margin-top: 13%;
+    color: red;
+    line-height: 1.5;
+}
+
+.login{
+    height: 67%;
+    width: 25%;
+    float: left;
+    background-color: white;
+    margin-left: 7%;
+    margin-top: 4%;
+    border-radius: 20px;
+    border: 3px solid red;
+}
+.login h1{
+    margin: 12% 20%;
+    color: red;
+}
+.login form{
+    margin: 15% 10%;
+    font-size: 30px;
+}
+.login button{
+    margin: 17% 35%;
+    font-size: 20px;
+    background-color: blue;
+    color: white;
+    padding: 5px 20px;
+}
+.foot{
+    height: 30%;
+    width: 100%;
+    text-align: center;
+    float: left;
+    color: white;
+    background-position: bottom right;
+}
+.foot span{
+    color: red;
+}

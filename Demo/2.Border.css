@@ -1,0 +1,369 @@
+body{
+    background-color: darkblue;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.bigger{
+    height: 800px;
+    width: 100%;
+}
+.hbar{
+    height: 15%;
+    width: 100%;
+}
+.hbar1 li{
+    display: inline-block;
+    background-color: black;
+    margin: 15px 50px;
+    padding: 17px 55px;
+    margin-top: 35px;
+    text-align: center;
+    border: 2px solid white;
+}
+.hbar1{
+    color: white;
+}
+
+.vbar{
+    height: 85%;
+    width: 15%;
+    float: left;
+}
+.vbar1 li{
+    display: block;
+    background-color: black;
+    margin: 50px 50px;
+    padding: 10px 40px;
+    text-align: center;
+    border: 2px solid white;
+}
+.vbar1{
+    color: white;
+}
+
+.main{
+    height: 85%;
+    width: 85%;
+    margin-left: 15%;
+}
+.one{
+    height: 4%;
+    width: 30%;
+    float: left;
+    background-color: red;
+}
+.two{
+    height: 2%;
+    width: 2%;
+    float: left;
+    background-color: blue;
+}
+.three{
+    height: 2%;
+    width: 6%;
+    background-color: blue;
+    float: left;
+}
+.four{
+    height: 2%;
+    width: 20%;
+    background-color: red;
+    float: left;
+}
+.five{
+    height: 2%;
+    width: 36%;
+    float: left;
+}
+.seven{
+    height: 2%;
+    width: 4%;
+    float: left;
+    background-color: blue;
+}
+.eight{
+    height: 2%;
+    width: 32%;
+    float: left;
+}
+.nine{
+    height: 2%;
+    width: 8%;
+    float: left;
+    background-color: blue;
+}
+.ten{
+    height: 2%;
+    width: 20%;
+    background-color: red;
+    float: left;
+}
+.six{
+    height: 2%;
+    width: 6%;
+    float: left;
+    background-color: blue;
+}
+.eleven{
+    height: 2%;
+    width: 10%;
+    background-color: blue;
+    float: left;
+}
+.twel{
+    height: 2%;
+    width: 10%;
+    background-color: red;
+    float: left;
+}
+.tone{
+    height: 2%;
+    width: 16%;
+    background-color: blue;
+    float: left;
+}
+.ttwo{
+    height: 2%;
+    width: 28%;
+    float: left;
+}
+.tthree{
+    height: 2%;
+    width: 16%;
+    background-color: blue;
+    float: left;
+}
+.tfour{
+    height: 2%;
+    width: 18%;
+    float: left;
+    background-color: blue;
+}
+.tfive{
+    height: 2%;
+    width: 24%;
+    float: left;
+}
+.tsix{
+    height: 2%;
+    width: 18%;
+    float: left;
+    background-color: blue;
+}
+.a{
+    height: 2%;
+    width: 20%;
+    float: left;
+}
+.b{
+    height: 2%;
+    width: 40%;
+    float: left;
+    background-color: blue;
+}
+.c{
+    height: 2%;
+    width: 12%;
+    float: left;
+    background-color: blue;
+}
+.d{
+    height: 2%;
+    width: 16%;
+    float: left;
+}
+.e{
+    height: 2%;
+    width: 42%;
+    float: left;
+    background-color: blue;
+}
+.f{
+    height: 2%;
+    width: 24%;
+    float: left;
+    background-color: blue;
+}
+.g{
+    height: 2%;
+    width: 12%;
+    float: left;
+}
+.h{
+    height: 2%;
+    width: 24%;
+    background-color: blue;
+    float: left;
+}
+.j{
+    height: 2%;
+    width: 26%;
+    float: left;
+    background-color: blue;
+}
+.k{
+    height: 2%;
+    width: 8%;
+    float: left;
+}
+.l{
+    height: 2%;
+    width: 26%;
+    float: left;
+    background-color: blue;
+}
+.m{
+    height: 2%;
+    width: 18%;
+    float: left;
+    background-color: blue;
+}
+.n{
+    height: 2%;
+    width: 4%;
+    float: left;
+}
+.o{
+    height: 2%;
+    width: 22%;
+    float: left;
+    background-color: blue;
+}
+.p{
+    height: 2%;
+    width: 20%;
+    float: left;
+    background-color: blue;
+}
+.q{
+    height: 2%;
+    width: 24%;
+    float: left;
+    background-color: blue;
+}
+.i{
+    height: 5%;
+    width: 10%;
+    float: left;
+    background-color: black;
+}
+.ii{
+    height: 5%;
+    width: 10%;
+    float: left;
+    background-color: white;
+}
+.iii{
+    height: 5%;
+    width: 2%;
+    float: left;
+}
+.iv{
+    height: 5%;
+    width: 10%;
+    float: left;
+    background-color: black;
+}
+.v{
+    height: 5%;
+    width: 10%;
+    float: left;
+}
+.vi{
+    height: 5%;
+    width: 36%;
+    float: left;
+}
+.vii{
+    height: 5%;
+    width: 4%;
+    float: left;
+}
+.viii{
+    height: 5%;
+    width: 32%;
+    float: left;
+}
+.ix{
+    height: 5%;
+    width: 4%;
+    float: left;
+}
+.x{
+    height: 5%;
+    width: 6%;
+    float: left;
+}
+.xi{
+    height: 5%;
+    width: 28%;
+    float: left;
+}
+.xii{
+    height: 5%;
+    width: 8%;
+    float: left;
+}
+.xiii{
+    height: 5%;
+    width: 24%;
+    float: left;
+}
+
+.xv{
+    height: 5%;
+    width: 100%;
+    float: left;
+}
+
+.xx{
+    height: 40%;
+    width: 100%;
+    float: left;
+}
+.xvi{
+    height: 100%;
+    width: 20%;
+    margin-left: 4%;
+    float: left;
+}
+.xvii{
+    height: 100%;
+    width: 20%;
+    float: left;
+    margin-left: 2%;
+    background-color: black;
+}
+.xvii{
+    height: 100%;
+    width: 20%;
+    float: left;
+    margin-left: 2%;
+    background-color: black;
+}
+.xxi{
+    height: 20%;
+    width: 20%;
+    float: left;
+    background-color: white;
+}
+.xxii{
+    height: 20%;
+    width: 20%;
+    float: left;
+    background-color: black;
+}
+.xxxx{
+    height: 5%;
+    width: 40%;
+    float: left;
+    background-color: black;
+}
+.xxiix{
+    height: 5%;
+    width: 40%;
+    float: left;
+    background-color: white;
+}

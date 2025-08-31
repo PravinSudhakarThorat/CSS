@@ -1,0 +1,173 @@
+body{
+    background-image: url('../Images/tech1.jpg');
+    background-size: 100%;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.dm{
+    height: 720px;
+    width: 100%;
+    float: left;
+    /* background-color: red; */
+}
+.menu{
+    height: 60px;
+    width: 100%;
+    float: left;
+    background-color: black;
+}
+.vm{
+    height: 100%;
+    width: 18%;
+    float: left;
+    padding-top: 10px;
+    /* margin-top: 10px; */
+    color: white;
+    background-color: darkblue;
+    text-align: center;
+}
+.inpu{
+    height: 90%;
+    width: 30%;
+    float: left;
+    margin-left: 10px;
+    text-align: center;
+}
+input{
+    height: 100%;
+    width: 100%;
+    margin-top: 5px;
+    border-radius: 20px;
+    padding: 13px;
+    text-align: center;
+}
+button{
+    margin-left: 5px;
+    float: left;
+    height: 70%;
+    margin-top: 8px;
+    width: 8%;
+    background-color: darkblue;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+}
+.abc{
+    height: 100%;
+    width: 17%;
+    margin-left: 120px;
+    float: left;
+}
+.abc h1{
+    float: left;
+    border-radius: 100%;
+    color: white;
+    text-align: center;
+    background-color: darkblue;
+}
+.imgs{
+    width: 48px;
+    float: right;
+    margin-top: 3px;
+    margin-right: 100px;
+}
+.imgs img{
+    border-radius: 100%;
+    width: 100%;
+    border: 3px solid white;
+}
+
+
+.vmenu{
+    height: 660px;
+    width: 18%;
+    float: left;
+    /* border-top: 5ps solid black; */
+    /* background-color: darkblue; */
+}
+.a{
+    height: 50px;
+    width: 100%;
+    padding-left: 6%;
+    margin-top: 5px;
+    box-sizing: border-box;
+    color: white;
+    background-color: darkblue;
+}
+.b{
+    height: 165px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(9, 247, 247, 0.4);
+    color: yellow;
+    padding-top: 20px;
+    padding-left: 14%;
+    /* background-color: red; */
+}
+
+.bodi{
+    height: 500px;
+    width: 82%;
+    float: left;
+    /* background-color: yellow; */
+}
+.img1{
+    height: 85%;
+    width: 28%;
+    border: 3px solid red;
+    float: left;
+    margin-left: 40px;
+    margin-top: 25px;
+    padding-top: 1.5%;
+}
+.img1 img{
+    height: 50%;
+    border: 5px solid white;
+    margin-left: 17%;
+    text-align: center;
+    width: 60%;
+    border-radius: 100%;
+}
+.img1 h2{
+    height: 12%;
+    width: 100%;
+    padding-top: 6%;
+    color: yellow;
+    text-align: center;
+}
+
+.foot{
+    height: 160px;
+    width: 82%;
+    float: left;
+    background-color: green;
+}
+.mail{
+    height: 100%;
+    width: 33.33%;
+    /* padding-top: 1%; */
+    box-sizing: border-box;
+    float: left;
+    background-color: darkblue;
+    color: white;
+    line-height: 1.8;
+    text-align: center;
+}
+.mail1{
+    height: 100%;
+    width: 33.33%;
+    /* padding-top: 1%; */
+    box-sizing: border-box;
+    float: left;
+    background-color: black;
+    color: white;
+    line-height: 1.8;
+    text-align: center;
+}
+.bodi h1{
+    color: white;
+    text-align: center;
+    font-size: 40px;
+}
